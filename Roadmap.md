@@ -4,7 +4,7 @@ But no worries, all these features are coming soon! :-) To give you some idea of
 
 ## VPaint 1.6 
 
-*Expected:* October 2015  
+*Expected:* January 2016  
 *Focus:* Most critical "not too long to implement" missing features for general usefulness/usability 
 
 * Scale and rotate selection
@@ -21,7 +21,7 @@ But no worries, all these features are coming soon! :-) To give you some idea of
 
 ## VPaint 1.7
 
-*Expected:* December 2015  
+*Expected:* February 2016  
 *Focus:* Improve behaviour, stability, and modularity of VPaint core  
 
 This version will not add any top-priority feature, but is required to reduce overall development time, increase VPaint stability, and make it easier for other apps to integrate VPaint core technology. Technical details below are given for completeness, you can skip to VPaint 1.8 if the first line scares you ;-) 
@@ -73,6 +73,7 @@ This version will not add any top-priority feature, but is required to reduce ov
 
 Below are some cool features that I'd like to see implemented, eventually, but most likely for version later than VPaint 2.0:
 
+* Sound support
 * Lighting/shading tools (advanced stylization of edges/faces, e.g., as in [Klaus](http://www.cartoonbrew.com/interviews/sergio-pablos-talks-about-his-stunning-hand-drawn-project-klaus-exclusive-113621.html))
 * Support for Bezier curves
 * Spline editor for tuning keyframes values and tangents
@@ -83,5 +84,6 @@ Below are some cool features that I'd like to see implemented, eventually, but m
 * Particle systems
 * Scripting: Python plugin API + Python interpreter integrated in VPaint
 * Direct .vec raw file editing from VPaint (i.e., something similar to "XML editor" in Inkscape, or developer tools in web browsers)
+* Better color picker
 
 However, most of those are rather long term and not trivial to implement, so don't keep your hope too high regarding time of completion ;-) But anyway: stay tuned!
