@@ -7,17 +7,16 @@ But no worries, all these features are coming soon! :-) To give you some idea of
 *Expected:* January 2016  
 *Focus:* Most critical "not too long to implement" missing features for general usefulness/usability 
 
-* Scale and rotate selection
-* Import VEC files
-* Basic SVG import, converting SVG paths to VEC edges (i.e., just enough to allow creating edge geometry in other apps)
-* Basic SVG export options (e.g., export the whole sequence as individual SVGs, export edge centerline instead of edge+width contour)
-* Import JPG/PNG images as background images (i.e., to allow using VPaint for inking/cleanup/vectorizing existing animations)
-* Ask "Do you want to save?" before discarding unsaved work
-* Autosave + crash recovery
-* Preferences dialog
-* Shortcuts dialog
-* Grid
-* Auto-center selection/illustration in view (for when you get lost while panning)
+* [ ] Scale and rotate selection
+* [ ] Import VEC files
+* [ ] Basic SVG import, converting SVG paths to VEC edges (i.e., just enough to allow creating edge geometry in other apps)
+* [ ] Basic SVG export options (e.g., export the whole sequence as individual SVGs, export edge centerline instead of edge+width contour)
+* [x] Import JPG/PNG images as background images (i.e., to allow using VPaint for inking/cleanup/vectorizing existing animations)
+* [ ] Ask "Do you want to save?" before discarding unsaved work
+* [ ] Autosave + crash recovery
+* [ ] Preferences dialog
+* [ ] Shortcuts dialog
+* [ ] Auto-center selection/illustration in view (for when you get lost while panning)
 
 ## VPaint 1.7
 
