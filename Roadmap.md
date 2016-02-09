@@ -9,7 +9,7 @@ But no worries, all these features are coming soon! :-) To give you some idea of
 
 * [X] Scale and rotate selection
 * [x] Import JPG/PNG images as background images (i.e., to allow using VPaint for inking/cleanup/vectorizing existing animations)
-* [ ] Ask "Do you want to save?" before discarding unsaved work
+* [X] Ask "Do you want to save?" before discarding unsaved work
 
 ## VPaint 1.7
 
