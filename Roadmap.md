@@ -18,25 +18,25 @@ But no worries, all these features are coming soon! :-) To give you some idea of
 
 This version will not add any top-priority feature, but is required to reduce overall development time, increase VPaint stability, and make it easier for other apps to integrate VPaint core technology. Technical details below are given for completeness, you can skip to VPaint 1.8 if the first line scares you ;-) 
 
-* Rewrite "VectorAnimationComplex" as "OpenVAC" (no Qt dependency; no OpenGL dependency; no VPaint-Gui dependency) 
-* Separate highlighting, selection, triangulation, picking, and I/O logic from OpenVAC topology core
-* Add "shrink" topological operator
-* Add inbetween cells topolological operators
-* Improve behaviour of key cells topological operators w.r.t. incident inbetween cells (i.e., be as non-destructive as possible)
+* [ ] Rewrite "VectorAnimationComplex" as "OpenVAC" (no Qt dependency; no OpenGL dependency; no VPaint-Gui dependency) 
+* [ ] Separate highlighting, selection, triangulation, picking, and I/O logic from OpenVAC topology core
+* [ ] Add "shrink" topological operator
+* [ ] Add inbetween cells topolological operators
+* [ ] Improve behaviour of key cells topological operators w.r.t. incident inbetween cells (i.e., be as non-destructive as possible)
 
 ## VPaint 1.8
 
 *Expected:* April 2016  
 *Focus:* General Gui and import features
 
-* Preferences dialog
-* Shortcuts dialog
-* Auto-center selection/illustration in view (for when you get lost while panning)
-* Autosave + crash recovery
-* Improved onion skinning
-* Import VEC files
-* Basic SVG import, converting SVG paths to VEC edges (i.e., just enough to allow creating edge geometry in other apps)
-* Basic SVG export options (e.g., export the whole sequence as individual SVGs, export edge centerline instead of edge+width contour)
+* [ ] Preferences dialog
+* [ ] Shortcuts dialog
+* [ ] Auto-center selection/illustration in view (for when you get lost while panning)
+* [ ] Autosave + crash recovery
+* [ ] Improved onion skinning
+* [ ] Import VEC files
+* [ ] Basic SVG import, converting SVG paths to VEC edges (i.e., just enough to allow creating edge geometry in other apps)
+* [ ] Basic SVG export options (e.g., export the whole sequence as individual SVGs, export edge centerline instead of edge+width contour)
 
 
 ## VPaint 1.9
