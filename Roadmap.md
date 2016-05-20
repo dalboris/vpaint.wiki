@@ -4,7 +4,7 @@ But no worries, all these features should be part of VPaint as soon as possible!
 
 Though, I'm not going to lie: "as soon as possible" is actually a long time. Between VPaint 1.6 and VPaint 1.7, I have decided to rewrite from scratch a significant part of the source code of VPaint, which is a daunting task but a necessary evil to get the performance and reliability required for production use.
 
-I *think* this task can be finished by August 2016. But unfortunately, it is very hard to estimate, and let's be honest, so far I have miserably failed to do correct release date prediction...
+I *think* this task can be finished by August 2016. But unfortunately, it is very hard to estimate, and let's be honest, so far I have miserably failed to do correct release date estimations...
 
 Therefore, the roadmap below is only a "best case" scenario. I do promise to keep development going, and promise to release one of the best open-source 2D animation app, because I love this art form, I believe in open-source software, and I believe I have the skills and dedication to make it happen. But unfortunately, I cannot promise a release date, and great software takes time to develop.
 
