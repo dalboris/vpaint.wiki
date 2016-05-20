@@ -19,7 +19,7 @@ No new features. This is "just" a requirement to make all the rest happen :-)
 
 ## VPaint 1.8
 
-*Expected:* January 2017
+*Expected:* January 2017  
 *Focus:* General Gui and import features
 
 * [ ] Preferences dialog
