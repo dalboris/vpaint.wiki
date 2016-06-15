@@ -17,7 +17,7 @@ But I needed to move on with my research, and couldn't wait for this rewriting t
 *Expected:* September 2016  
 *Focus:* Various features I need to complete my PhD.
 
-* [ ] Export PNG as seen in current view (e.g., with outline, onion skinning, etc...)
+* [X] Export PNG as seen in current view (e.g., with outline, onion skinning, etc...)
 * [ ] Make "inbetween selection" generate several possibilities, and let the user cycle through them.
 * [ ] Improve "inbetween selection" for multiple selection of edges
 * [ ] Implement "inbetween selection" for faces
