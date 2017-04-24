@@ -12,7 +12,7 @@ Yep. And based on past trends (= complete failure to estimate release dates), it
 
 ## VPaint 1.7
 
-*Expected:* April 2017
+*Expected:* July 2017
 *Focus:* General Gui and import features
 
 * [X] Export PNG as seen in current view (e.g., with outline, onion skinning, etc...)
@@ -26,7 +26,7 @@ Yep. And based on past trends (= complete failure to estimate release dates), it
 
 ## VPaint 1.8
 
-*Expected:* August 2017  
+*Expected:* December 2017  
 *Focus:* Animation features
 
 * [ ] Layers
@@ -34,7 +34,7 @@ Yep. And based on past trends (= complete failure to estimate release dates), it
 
 ## VPaint 1.9
 
-*Expected:* December 2017  
+*Expected:* April 2018  
 *Focus:* Rewrite VPaint core for performance and stability
 
 * [X] New build system
@@ -57,7 +57,7 @@ Yep. And based on past trends (= complete failure to estimate release dates), it
 
 ## VPaint 1.10
 
-*Expected:* April 2018  
+*Expected:* August 2018  
 *Focus:* Drawing and vector graphics features
 
 * Edge styling (e.g., cap style, join style, dashing, arrows)
